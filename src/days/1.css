@@ -1,0 +1,14 @@
+/* Ejemplo de animación propia para el día 1.
+   El overlay del día siempre es #highlight-day-N.
+   Dentro tienes: .img-wrapper (contenido), .ghost-0..5 y .inner-ghost-0..3
+   (capas vacías para decorar, igual que en el proyecto original). */
+#highlight-day-1 .ghost-0 {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.35), transparent 55%);
+  animation: day1-pulse 4s ease-in-out infinite;
+}
+@keyframes day1-pulse {
+  0%, 100% { opacity: 0.4; scale: 0.9; }
+  50% { opacity: 1; scale: 1.1; }
+}

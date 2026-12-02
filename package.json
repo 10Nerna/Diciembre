@@ -1,0 +1,7 @@
+{
+  "name": "advent-calendar-de-recuerdos",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "npx serve src" },
+  "prettier": { "semi": false, "singleQuote": true }
+}
