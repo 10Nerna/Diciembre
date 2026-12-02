@@ -29,7 +29,7 @@ window.CALENDAR = {
   footer: '',
 
   year: 2026, // año del 1 al 24 de diciembre
-  lockedMessage: 'Todavía no es el día {day}, mi amor ❤️',
+  lockedMessage: 'Todavía no es el día {day}, mi amor. 💗',
   lockedButton: 'Vale...',
   shuffle: true, // true = puertas desordenadas como el original
   shuffleSeed: 7, // cambia el número para otro orden (se mantiene fijo entre visitas)
