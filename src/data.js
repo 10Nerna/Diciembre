@@ -80,8 +80,8 @@ window.CALENDAR = {
   blocks: [
     { 
       type: 'letter', 
-      title: 'Felices 5 meses de novios.', 
-      text: 'Cinco meses desde que me dijiste que sí, y todavía siento que fue el día más bonito de mi vida.\n\nGracias por llegar a mi vida, por quedarte y hacerme tan feliz.', 
+      title: 'Felices 6 meses de novios.', 
+      text: 'Seis meses desde que me dijiste que sí, y todavía siento que fue el día más bonito de mi vida.\n\nGracias por llegar a mi vida, por quedarte y hacerme tan feliz.', 
       sign: 'Te amo muchísimo, amor. 💗' 
     },
     { 
@@ -149,8 +149,8 @@ window.CALENDAR = {
   blocks: [
     { 
       type: 'letter', 
-      title: 'Felices 11 meses juntitos.', 
-      text: 'Quiero darte las gracias por estos 11 meses, por permitirme ser parte de tu vida y por todos los momentos que hemos compartido.\n\nMe siento muy feliz y orgulloso de poder llamarte mi novia.\n\nTe amo mucho. 💗', 
+      title: 'Felices 10 meses juntitos.', 
+      text: 'Quiero darte las gracias por estos diez meses, por permitirme ser parte de tu vida y por todos los momentos que hemos compartido.\n\nMe siento muy feliz y orgulloso de poder llamarte mi novia.\n\nTe amo mucho. 💗', 
       sign: '— Ariel. 💗' 
     },
     { 
