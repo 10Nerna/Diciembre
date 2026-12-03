@@ -130,16 +130,33 @@ const renderers = {
     const w = el('div', 'video')
     const yt = b.youtube && youtubeId(b.youtube)
     const drive = b.drive && (b.drive.match(/\/d\/([\w-]+)/) || [])[1]
+
     if (drive) {
       const f = el('iframe')
       f.src = `https://drive.google.com/file/d/${drive}/preview`
-      f.allow = 'autoplay; fullscreen'
+      f.title = b.caption || 'Video de Google Drive'
+      f.loading = 'lazy'
+      f.referrerPolicy = 'strict-origin-when-cross-origin'
+      f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'
       f.allowFullscreen = true
       w.append(f)
+
+      // Enlace alternativo por si el reproductor integrado de Drive falla en móviles.
+      const fallback = el('a', 'video-fallback', 'Si no se ve bien, ábrelo aquí ↗')
+      fallback.href = `https://drive.google.com/file/d/${drive}/view`
+      fallback.target = '_blank'
+      fallback.rel = 'noopener noreferrer'
+
+      const box = el('div', 'video-box')
+      box.append(w, fallback)
+      if (b.caption) box.append(el('div', 'block-caption', b.caption))
+      return box
     } else if (yt) {
       const f = el('iframe')
       f.src = `https://www.youtube-nocookie.com/embed/${yt}?rel=0`
-      f.allow = 'accelerometer; encrypted-media; picture-in-picture; fullscreen'
+      f.title = b.caption || 'Video de YouTube'
+      f.loading = 'lazy'
+      f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen'
       f.allowFullscreen = true
       w.append(f)
     } else {
@@ -151,6 +168,7 @@ const renderers = {
       if (b.poster) v.poster = b.poster
       w.append(v)
     }
+
     if (!b.caption) return w
     const box = el('div', 'video-box')
     box.append(w, el('div', 'block-caption', b.caption))
